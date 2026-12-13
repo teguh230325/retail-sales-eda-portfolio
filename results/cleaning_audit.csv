@@ -1,0 +1,4 @@
+table,rows_before,duplicates_removed,invalid_required_removed,rows_after,missing_before,missing_after
+sales,421570,0,0,421570,0,0
+features,8190,0,0,8190,24040,24040
+stores,45,0,0,45,0,0
