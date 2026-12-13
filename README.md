@@ -138,7 +138,7 @@ Sebagai skenario ilustratif, peningkatan 1% dari rata-rata penjualan minggu libu
 Analisis bersifat deskriptif, bukan kausal. Data historis 5 Februari 2010–26 Oktober 2012 tidak mewakili kondisi sekarang. Mata uang tidak dinyatakan pada data card; angka menggunakan satuan dataset. Penjualan bukan laba; tidak tersedia biaya, margin, atau identitas produk. Data promosi tidak lengkap dan jumlah minggu per bulan berbeda.
 
 ## Penggunaan AI
-ChatGPT membantu penyusunan kode awal, penjelasan metode, dan draf dokumentasi. Mahasiswa menjalankan notebook di Google Colab dan menyediakan hasil eksekusi untuk ditinjau. Sebelum pengumpulan, mahasiswa perlu memeriksa dan menyesuaikan interpretasi serta menjelaskan kontribusinya sendiri.
+ChatGPT membantu penyusunan kode awal. Mahasiswa menjalankan notebook di Google Colab dan menyediakan hasil eksekusi untuk ditinjau. Sebelum pengumpulan, mahasiswa perlu memeriksa dan menyesuaikan interpretasi serta menjelaskan kontribusinya sendiri.
 
 ## Portofolio lainnya
 
